@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio de Sergio Serrano Figueroa - Aplicaciones Web 2º SMR</title>
+  <meta name="description" content="Portfolio con las prácticas del módulo Aplicaciones Web de 2º SMR.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <h1>Sergio Serrano Figueroa</h1>
+    <p>Portfolio de prácticas · Aplicaciones Web (0228) · 2.º SMR · IES Rafael Alberti</p>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul>
+      <li><a href="#xampp">XAMPP</a></li>
+      <li><a href="#lamp">LAMP</a></li>
+      <li><a href="#wordpress">WordPress</a></li>
+      <li><a href="#formulario">Formulario JS</a></li>
+    </ul>
+  </nav>
+
+  <main id="principal">
+    <h2>Prácticas realizadas</h2>
+    <p class="intro">Cada tarjeta resume una práctica. Desde ella puedes abrir la memoria en PDF o ver todos sus archivos en GitHub.</p>
+
+    <div class="tarjetas">
+
+      <!-- Práctica 1 -->
+      <article class="tarjeta" id="xampp">
+        <figure>
+          <img src="practica-xampp/capturas/01_localhost.png" alt="Página de inicio de XAMPP en localhost" width="1536" height="960" loading="lazy">
+          <figcaption>XAMPP funcionando en localhost.</figcaption>
+        </figure>
+        <h3>1. Instalación de XAMPP en Windows</h3>
+        <p>Instalación de XAMPP, contraseña de root en phpMyAdmin, cambio del directorio raíz a <code>C:\web</code> y hosts virtuales <code>p1.alberti.com</code> y <code>p2.alberti.com</code>.</p>
+        <ul class="etiquetas">
+          <li>Apache</li>
+          <li>PHP</li>
+          <li>Hosts virtuales</li>
+        </ul>
+        <p class="enlaces">
+          <a href="practica-xampp/Practica_XAMPP_Sergio_Serrano.pdf">Memoria (PDF)</a>
+          <a href="https://github.com/sserfig946/sserfig946-github/tree/main/practica-xampp" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </p>
+      </article>
+
+      <!-- Práctica 2 -->
+      <article class="tarjeta" id="lamp">
+        <figure>
+          <img src="practica-lamp/capturas/02_phpmyadmin.png" alt="phpMyAdmin en el servidor Debian" width="1536" height="960" loading="lazy">
+          <figcaption>phpMyAdmin en Debian 13.</figcaption>
+        </figure>
+        <h3>2. Servidor LAMP en Linux</h3>
+        <p>Apache, MariaDB y PHP en Debian 13: permisos de los sitios, host virtual HTTP y HTTPS con certificado autofirmado y web de usuario con <code>userdir</code>.</p>
+        <ul class="etiquetas">
+          <li>Linux</li>
+          <li>MariaDB</li>
+          <li>HTTPS</li>
+        </ul>
+        <p class="enlaces">
+          <a href="practica-lamp/Practica_LAMP_Sergio_Serrano.pdf">Memoria (PDF)</a>
+          <a href="https://github.com/sserfig946/sserfig946-github/tree/main/practica-lamp" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </p>
+      </article>
+
+      <!-- Práctica 3 -->
+      <article class="tarjeta" id="wordpress">
+        <figure>
+          <img src="practica-wordpress/capturas/01_portada.png" alt="Portada del blog Vice City Diaries" width="1280" height="1400" loading="lazy">
+          <figcaption>Portada del blog Vice City Diaries.</figcaption>
+        </figure>
+        <h3>3. Blog con WordPress</h3>
+        <p>Blog sobre LAMP con tema personalizado, plugins, menú, widgets y usuarios. Copia de seguridad con Duplicator y migración al hosting InfinityFree.</p>
+        <ul class="etiquetas">
+          <li>CMS</li>
+          <li>Plugins</li>
+          <li>Hosting</li>
+        </ul>
+        <p class="enlaces">
+          <a href="practica-wordpress/Practica_WordPress_Sergio_Serrano.pdf">Memoria (PDF)</a>
+          <a href="http://vicecitydiaries.infinityfreeapp.com" target="_blank" rel="noopener noreferrer">Visitar el blog</a>
+          <a href="https://github.com/sserfig946/sserfig946-github/tree/main/practica-wordpress" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </p>
+      </article>
+
+      <!-- Práctica 4 -->
+      <article class="tarjeta" id="formulario">
+        <figure>
+          <img src="practica-formulario-js/capturas/03_datos_incorrectos.png" alt="Formulario de registro mostrando errores de validación" width="900" height="820" loading="lazy">
+          <figcaption>Formulario con errores de validación.</figcaption>
+        </figure>
+        <h3>4. Formulario con validación</h3>
+        <p>Formulario de registro que no se envía hasta que el nombre, los apellidos, la edad, el móvil y el correo son correctos.</p>
+        <ul class="etiquetas">
+          <li>Formularios</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+        <p class="enlaces">
+          <a href="practica-formulario-js/index.html">Probar el formulario</a>
+          <a href="practica-formulario-js/Practica_Formulario_JS_Sergio_Serrano.pdf">Memoria (PDF)</a>
+          <a href="https://github.com/sserfig946/sserfig946-github/tree/main/practica-formulario-js" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </p>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>&copy; 2026 Sergio Serrano Figueroa · IES Rafael Alberti</p>
+    <p><a href="#principal">Volver arriba</a></p>
+  </footer>
+</body>
+</html>

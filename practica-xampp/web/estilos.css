@@ -1,0 +1,15 @@
+/* Estilos de C:\web (clase.html e index.html) */
+body {
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+/* Sustituye a la etiqueta obsoleta <center> */
+.centrado {
+  text-align: center;
+}
+
+/* Sustituye a <font color="red" size="6"> */
+.instituto {
+  color: red;
+  font-size: 2rem;
+}

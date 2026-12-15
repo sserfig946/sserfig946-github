@@ -1,0 +1,56 @@
+{
+  "blog": {
+    "nombre": "Vice City Diaries",
+    "descripcion": "Blog fan de GTA VI: noticias, guías y todo sobre Leonida",
+    "colores": {"rosa": "#FF2E88", "morado": "#7B2FF7", "naranja": "#FF8A3D", "noche": "#120A2A", "cian": "#22D3EE"}
+  },
+  "categorias": [
+    {"nombre": "Noticias", "slug": "noticias", "descripcion": "Últimas novedades sobre GTA VI"},
+    {"nombre": "Guías", "slug": "guias", "descripcion": "Guías, consejos y análisis del mapa y los personajes"}
+  ],
+  "articulos": [
+    {
+      "titulo": "Bienvenidos a Leonida: el estado de GTA VI",
+      "categoria": "noticias",
+      "etiquetas": ["Leonida", "Vice City", "mapa"],
+      "imagen": "leonida.png",
+      "contenido": "<p>GTA VI nos lleva al estado ficticio de <strong>Leonida</strong>, inspirado en Florida, con <strong>Vice City</strong> como gran ciudad protagonista. En este blog vamos a recopilar todo lo que se sabe del juego.</p><h2>Zonas que se han visto en los tráilers</h2><ul><li><strong>Vice City</strong>: playas, rascacielos y vida nocturna de neón.</li><li><strong>Los Cayos</strong>: islas unidas por puentes sobre el mar.</li><li><strong>Pantanos</strong>: zonas salvajes con caimanes.</li><li><strong>Zonas rurales</strong> y pueblos pequeños del interior.</li></ul><p>Más información en la <a href=\"https://www.rockstargames.com/VI\" target=\"_blank\">web oficial de Rockstar Games</a>.</p>"
+    },
+    {
+      "titulo": "Lucia y Jason: los protagonistas",
+      "categoria": "guias",
+      "etiquetas": ["personajes", "Lucia", "Jason"],
+      "imagen": "protagonistas.png",
+      "contenido": "<p>Por primera vez en la saga principal moderna tenemos una <strong>pareja protagonista</strong>: <em>Lucia</em> y <em>Jason</em>.</p><table><thead><tr><th>Personaje</th><th>Lo que sabemos</th></tr></thead><tbody><tr><td>Lucia</td><td>Primera protagonista femenina de la saga principal en décadas.</td></tr><tr><td>Jason</td><td>Compañero de Lucia en sus golpes por Leonida.</td></tr></tbody></table><p>La relación entre ambos recuerda a la historia de <strong>Bonnie y Clyde</strong>, según la comunidad.</p>"
+    },
+    {
+      "titulo": "Analizamos el primer tráiler",
+      "categoria": "noticias",
+      "etiquetas": ["tráiler", "vídeo", "Rockstar"],
+      "imagen": "trailer.png",
+      "video": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+      "contenido": "<p>El primer tráiler oficial batió récords de visualizaciones en YouTube en sus primeras 24 horas. Aquí lo tienes:</p>[VIDEO]<h2>Lo que más nos llamó la atención</h2><ol><li>El nivel de detalle de las playas y la iluminación al atardecer.</li><li>La cantidad de gente en las calles.</li><li>Las referencias a las redes sociales dentro del juego.</li></ol>"
+    },
+    {
+      "titulo": "Guía de vehículos que esperamos ver",
+      "categoria": "guias",
+      "etiquetas": ["vehículos", "coches", "guía"],
+      "imagen": "vehiculos.png",
+      "contenido": "<p>Vice City siempre ha tenido coches deportivos, lanchas y motos. Esta es nuestra <strong>lista de deseos</strong>:</p><table><thead><tr><th>Tipo</th><th>Ejemplo</th><th>Zona ideal</th></tr></thead><tbody><tr><td>Deportivo</td><td>Descapotable clásico</td><td>Ocean Drive</td></tr><tr><td>Barco</td><td>Lancha rápida</td><td>Los Cayos</td></tr><tr><td>Todoterreno</td><td>Hidrodeslizador</td><td>Pantanos</td></tr></tbody></table><p><em>Esta lista es una opinión del blog, no información oficial.</em></p>"
+    },
+    {
+      "titulo": "Fechas clave de GTA VI",
+      "categoria": "noticias",
+      "etiquetas": ["fechas", "lanzamiento", "PS5", "Xbox"],
+      "imagen": "calendario.png",
+      "contenido": "<p>Repasamos los momentos más importantes desde el anuncio del juego:</p><ul><li><strong>Diciembre de 2023</strong>: se publica el primer tráiler.</li><li><strong>Mayo de 2025</strong>: llega el segundo tráiler.</li><li><strong>2026</strong>: año de lanzamiento anunciado para <strong>PS5</strong> y <strong>Xbox Series X|S</strong>.</li></ul><p>Consulta las fechas exactas siempre en las <a href=\"https://www.rockstargames.com/newswire\" target=\"_blank\">noticias oficiales de Rockstar</a>. En la sección <em>Eventos</em> del blog tienes el calendario.</p>"
+    },
+    {
+      "titulo": "Consejos para empezar en Vice City",
+      "categoria": "guias",
+      "etiquetas": ["consejos", "principiantes", "guía"],
+      "imagen": "consejos.png",
+      "contenido": "<p>Si es tu primer GTA, estos consejos generales de la saga te van a venir bien:</p><ol><li><strong>Guarda a menudo</strong> en los puntos seguros.</li><li>Explora el mapa antes de lanzarte a las misiones principales.</li><li>Usa el <em>modo foto</em> para sacar capturas de los atardeceres.</li><li>Respeta a los demás jugadores en el modo online.</li></ol><blockquote><p>Lo mejor de un GTA es perderse por la ciudad sin prisa.</p></blockquote>"
+    }
+  ]
+}

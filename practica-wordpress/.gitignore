@@ -1,0 +1,7 @@
+﻿# Seguridad: nunca subir contraseñas ni volcados de la base de datos
+*.sql
+wp-config.php
+usuarios_prueba.txt
+*.daf
+installer.php
+

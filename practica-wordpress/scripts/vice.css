@@ -1,0 +1,12 @@
+/* Vice City Diaries - estilo neón */
+.site-header, .main-header-bar, .ast-primary-header-bar, .ast-mobile-header-wrap .ast-primary-header-bar { background: #120A2A !important; border-bottom: 3px solid #FF2E88; }
+.main-header-menu .menu-link, .ast-header-break-point .main-navigation a { color: #FFFFFF !important; }
+.main-header-menu .menu-link:hover, .main-header-menu .current-menu-item > .menu-link { color: #FF2E88 !important; text-shadow: 0 0 8px #FF2E88; }
+.main-header-menu .sub-menu { background: #1C1040 !important; border-top: 2px solid #22D3EE; }
+.wp-block-cover h1 { text-shadow: 0 0 18px #FF2E88, 0 0 4px #7B2FF7; letter-spacing: 2px; }
+.wp-block-cover p { text-shadow: 0 0 6px #120A2A, 0 0 12px #120A2A; font-size: 1.3em; }
+.entry-title a:hover, a:hover { text-shadow: 0 0 6px #FF8A3D; }
+table { border-collapse: collapse; } th { background: #7B2FF7; color: #fff; } td, th { border: 1px solid #FF2E88 !important; padding: 8px; }
+.tagcloud a, .wp-block-tag-cloud a { color: #22D3EE !important; }
+.site-footer { border-top: 3px solid #7B2FF7; }
+.wp-block-embed-youtube iframe { width: 100% !important; height: auto !important; aspect-ratio: 16 / 9; }

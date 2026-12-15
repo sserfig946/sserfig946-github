@@ -1,0 +1,19 @@
+﻿# ---- Practica XAMPP: hosts virtuales ----
+<VirtualHost *:80>
+    ServerName localhost
+    DocumentRoot "C:/web"
+</VirtualHost>
+
+<VirtualHost *:80>
+    ServerName p1.alberti.com
+    DocumentRoot "C:/web/p1"
+    ErrorLog "logs/p1.alberti.com-error.log"
+    CustomLog "logs/p1.alberti.com-access.log" common
+</VirtualHost>
+
+<VirtualHost *:80>
+    ServerName p2.alberti.com
+    DocumentRoot "C:/web/p2"
+    ErrorLog "logs/p2.alberti.com-error.log"
+    CustomLog "logs/p2.alberti.com-access.log" common
+</VirtualHost>

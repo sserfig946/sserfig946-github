@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro - Sergio Serrano Figueroa</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <main class="tarjeta">
+        <h1>Registro</h1>
+        <p class="subtitulo">Rellena todos los campos. El formulario no se envía hasta que todos los datos sean correctos.</p>
+
+        <!-- novalidate: desactiva la validación del navegador para que la haga JavaScript -->
+        <form id="formulario" action="enviado.html" method="get" novalidate>
+            <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Sergio">
+                <span class="error" id="error-nombre"></span>
+            </div>
+
+            <div class="campo">
+                <label for="apellidos">Apellidos</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="Serrano Figueroa">
+                <span class="error" id="error-apellidos"></span>
+            </div>
+
+            <div class="campo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" placeholder="18 - 99">
+                <span class="error" id="error-edad"></span>
+            </div>
+
+            <div class="campo">
+                <label for="movil">Móvil</label>
+                <input type="tel" id="movil" name="movil" placeholder="666666666" maxlength="9">
+                <span class="error" id="error-movil"></span>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="correo@dominio.com">
+                <span class="error" id="error-correo"></span>
+            </div>
+
+            <div class="botones">
+                <button type="submit" class="enviar">Enviar</button>
+                <button type="reset" class="borrar">Borrar</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="validacion.js"></script>
+</body>
+</html>

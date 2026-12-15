@@ -1,0 +1,10 @@
+# Seguridad: nunca subir contraseñas ni volcados de bases de datos
+*.sql
+wp-config.php
+*.pem
+*.key
+
+# Archivos temporales de Word y del sistema
+~$*
+Thumbs.db
+desktop.ini
